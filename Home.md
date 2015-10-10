@@ -1,1 +1,1 @@
-Welcome to the Blog wiki!
+Welcome to the my Blog on Github!
