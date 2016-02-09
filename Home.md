@@ -1,1 +1,1 @@
-Blogging about coding.
+Blog about coding.
